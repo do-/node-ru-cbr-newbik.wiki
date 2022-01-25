@@ -26,5 +26,10 @@ const reader = await RuCBRNewBikReader.from ('20220119ED01OSBR.zip', {
   // filterAcc: e => e.regulationaccounttype === 'CRSA',
 })
 
-for await (const {bic, namep, adr, account} of reader) // do something
+for await (const {bic, namep, adr, account} of reader) {
+  // bic     -- БИК
+  // account -- кор. счёт
+  // namep   -- наименование (филиала) банка
+  // adr     -- адрес
+}
 ```
