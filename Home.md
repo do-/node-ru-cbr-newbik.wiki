@@ -17,3 +17,9 @@
 npm install ru-cbr-newbik
 ```
 # Как использовать
+
+```js
+const {RuCBRNewBikReader} = require ('ru-cbr-newbik')
+
+const reader = await RuCBRNewBikReader.from ('downloaded.zip')
+```
