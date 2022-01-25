@@ -31,5 +31,10 @@ for await (const {bic, namep, adr, account} of reader) {
   // account -- кор. счёт
   // namep   -- наименование (филиала) банка
   // adr     -- адрес
+  // теперь что-то сделать с этими и другими переменными...
 }
+
+// или, если реализована поточная обработка:
+
+reader.pipe (someObjectWriterStream)
 ```
