@@ -21,7 +21,10 @@ npm install ru-cbr-newbik
 ```js
 const {RuCBRNewBikReader} = require ('ru-cbr-newbik')
 
-const reader = await RuCBRNewBikReader.from ('20220119ED01OSBR.zip')
+const reader = await RuCBRNewBikReader.from ('20220119ED01OSBR.zip', {
+  // filterBic: e => ["20", "30"].includes (e.pttype),
+  // filterAcc: e => e.regulationaccounttype === 'CRSA',
+})
 
 for await (const {bic, namep, adr, account} of reader) // do something
 ```
